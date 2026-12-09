@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MindFolio — Private Offline Voice Notes & Draft Studio</title>
+  <style>
+    :root {
+      --bg: #F6F4EE;
+      --card: #FFFFFF;
+      --olive: #4D5442;
+      --olive-deep: #3D4434;
+      --olive-soft: #E9EDE3;
+      --ink: #2B2D28;
+      --muted: #666B60;
+      --border: #E5E2D9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 36px; }
+    .brand { font-size: 20px; font-weight: 700; color: var(--olive-deep); text-decoration: none; }
+    nav a { color: var(--olive); text-decoration: none; margin-left: 18px; font-size: 14px; font-weight: 600; }
+    nav a:hover { text-decoration: underline; }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--olive-soft);
+      color: var(--olive-deep);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 12px; font-size: 32px; line-height: 1.25; color: var(--olive-deep); }
+    .lead { font-size: 16px; color: var(--muted); margin: 0 0 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 16px; color: var(--olive-deep); }
+    .card p { margin: 0; font-size: 14px; color: var(--muted); }
+    footer { margin-top: 40px; font-size: 13px; color: var(--muted); text-align: center; }
+    footer a { color: var(--olive); text-decoration: none; margin: 0 8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html">MindFolio · 博文</a>
+      <nav>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="badge">100% On-Device · No Subscriptions</span>
+      <h1>Speak naturally. Turn voice into clean drafts—completely offline.</h1>
+      <p class="lead">
+        MindFolio is a calm, privacy-first voice-to-draft studio for iPhone. Record in the background or from the Lock Screen, transcribe locally on your device, and export clean Markdown—with zero cloud uploads and a single one-time unlock.
+      </p>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3>100% Offline &amp; Private</h3>
+        <p>Your recordings and transcripts stay exclusively on your iPhone. No accounts, no tracking, and no cloud servers.</p>
+      </div>
+      <div class="card">
+        <h3>Built for Clean Prose</h3>
+        <p>Auto-paragraphing on pauses, live highlight markers, local filler cleanup, and one-tap Markdown / Obsidian export.</p>
+      </div>
+      <div class="card">
+        <h3>Pay Once, Own Forever</h3>
+        <p>Try free with unlimited recording and 30 minutes of offline transcription. Unlock everything forever with one purchase.</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        &copy; 2026 MindFolio. All rights reserved.
+        &middot; <a href="./privacy.html">Privacy Policy</a>
+        &middot; <a href="./support.html">Support &amp; FAQ</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>

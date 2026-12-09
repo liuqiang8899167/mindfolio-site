@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MindFolio</title>
+  <style>
+    :root {
+      --bg: #F6F4EE;
+      --card: #FFFFFF;
+      --olive: #4D5442;
+      --olive-deep: #3D4434;
+      --ink: #2B2D28;
+      --muted: #666B60;
+      --border: #E5E2D9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+    .brand { font-size: 18px; font-weight: 700; color: var(--olive-deep); text-decoration: none; }
+    nav a { color: var(--olive); text-decoration: none; margin-left: 16px; font-size: 14px; font-weight: 600; }
+    article {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; color: var(--olive-deep); }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    h2 { margin: 26px 0 8px; font-size: 18px; color: var(--olive-deep); }
+    p, li { font-size: 15px; color: var(--ink); }
+    ul { padding-left: 20px; }
+    hr { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html">MindFolio · 博文</a>
+      <nav>
+        <a href="./index.html">Home</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </header>
+
+    <article>
+      <h1>Privacy Policy</h1>
+      <div class="meta">Effective Date: December 9, 2026 &middot; App: MindFolio (com.liuqiang.mindfolio)</div>
+
+      <h2>1. Data Not Collected</h2>
+      <p>
+        MindFolio is designed from the ground up as a 100% offline, privacy-first application. We do <strong>not</strong> collect, store, transmit, sell, or share any personal data, voice recordings, transcripts, notes, analytics, crash logs, or advertising identifiers.
+      </p>
+
+      <h2>2. On-Device Storage &amp; Processing</h2>
+      <ul>
+        <li>All voice recordings (<code>.m4a</code>), transcripts, drafts, and preferences are stored exclusively in your iPhone's local app sandbox.</li>
+        <li>Speech recognition and text formatting run locally on your device using Apple's on-device frameworks.</li>
+        <li>MindFolio requires no account creation or sign-in.</li>
+      </ul>
+
+      <h2>3. Permissions Used</h2>
+      <ul>
+        <li><strong>Microphone:</strong> Used solely to record your voice notes locally, including while the screen is locked or the app is in the background.</li>
+        <li><strong>Speech Recognition:</strong> Used solely to transcribe your recordings locally on your device.</li>
+      </ul>
+
+      <h2>4. Optional Custom Endpoint (Advanced Users)</h2>
+      <p>
+        MindFolio includes an optional, disabled-by-default setting that allows advanced users to connect their own OpenAI-compatible API endpoint. If you explicitly enable this feature and accept the in-app consent toggle:
+      </p>
+      <ul>
+        <li>Your API key is stored securely in your device's local iOS Keychain and is never sent to the developer.</li>
+        <li>Note text is transmitted directly from your device to the endpoint URL you configure, subject to that provider's privacy policy.</li>
+      </ul>
+
+      <h2>5. In-App Purchases</h2>
+      <p>
+        Payments and purchase restoration are handled directly by Apple via StoreKit 2. We never receive or store your payment information.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        If you have any questions about this Privacy Policy, please contact us at
+        <a href="mailto:support@mindfolio.app">support@mindfolio.app</a>.
+      </p>
+
+      <hr />
+
+      <h1>隐私政策（简体中文）</h1>
+      <p>
+        「博文（MindFolio）」是一款 100% 端侧离线优先的语音笔记应用。我们<strong>不收集、不上传、不存储、不共享</strong>您的任何个人数据、录音文件、转写文稿或行为统计。
+      </p>
+      <ul>
+        <li>所有录音与文稿仅保存在您的 iPhone 本地沙盒目录中，无需注册账号。</li>
+        <li>麦克风与语音识别权限仅用于本地录音与端侧离线转写。</li>
+        <li>面向高阶用户的「自定义 OpenAI 兼容接口」默认关闭；仅在您手动开启并勾选同意后，文本才会直接发往您自行填写的第三方端点，API Key 仅加密存储于本机 iOS Keychain。</li>
+        <li>买断购买与恢复购买完全由 Apple StoreKit 2 处理，开发者不接触任何支付信息。</li>
+      </ul>
+    </article>
+  </div>
+</body>
+</html>
